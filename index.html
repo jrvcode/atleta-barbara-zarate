@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Barbara Zarate | Atleta Profissional & Performance Dashboard</title>
+    <meta name="description" content="Acompanhe a jornada de evolução, biografia inspiradora e estatísticas de treino em tempo real do Strava da atleta Barbara Zarate. Seja forte, seja bondoso, seja corajoso.">
+    <meta name="keywords" content="Barbara Zarate, atleta, corrida de rua, ciclismo, Strava, dashboard, GTRun, evolução, corrida, esporte">
+    <meta name="author" content="Barbara Zarate">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Barbara Zarate | Atleta Profissional & Performance Dashboard">
+    <meta property="og:description" content="Acompanhe a jornada de evolução, biografia inspiradora e estatísticas de treino em tempo real do Strava de Barbara Zarate.">
+    <meta property="og:image" content="media/destaques/f61bb2cb-3db1-4e04-a4ae-0e6925a6eb93.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Barbara Zarate | Atleta Profissional & Performance Dashboard">
+    <meta property="twitter:description" content="Acompanhe a jornada de evolução, biografia inspiradora e estatísticas de treino em tempo real do Strava de Barbara Zarate.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar Premium com Efeito de Vidro -->
+    <header class="navbar-container">
+        <div class="navbar-wrapper">
+            <a href="#" class="logo">
+                <span class="logo-bold">BARBARA</span>
+                <span class="logo-light">ZARATE</span>
+            </a>
+            
+            <nav class="nav-links" id="nav-links">
+                <a href="#inicio" class="nav-link active">Início</a>
+                <a href="#jornada" class="nav-link">Minha Jornada</a>
+                <a href="#dashboard" class="nav-link">Estatísticas</a>
+                <a href="#atividades" class="nav-link">Feed Strava</a>
+                <a href="#galeria" class="nav-link">Galeria</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="#dashboard" class="btn-cta-small">
+                    <i class="fa-solid fa-chart-line"></i> Dashboard
+                </a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Abrir Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="#inicio" class="mobile-link">Início</a>
+        <a href="#jornada" class="mobile-link">Minha Jornada</a>
+        <a href="#dashboard" class="mobile-link">Estatísticas</a>
+        <a href="#atividades" class="mobile-link">Feed Strava</a>
+        <a href="#galeria" class="mobile-link">Galeria</a>
+        <a href="#dashboard" class="btn-mobile-cta">Estatísticas Strava</a>
+    </div>
+
+    <!-- Seção Hero -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-content">
+            <span class="badge">Atleta GTRun</span>
+            <h1 class="hero-title">O Caminho se Faz <span class="highlight-text">Correndo</span></h1>
+            <p class="hero-subtitle">Minha jornada de evolução física, mental e espiritual através do esporte.</p>
+            
+            <!-- Mantra Grid Animada -->
+            <div class="mantra-container">
+                <div class="mantra-card forte">
+                    <div class="mantra-icon-wrapper">
+                        <i class="fa-solid fa-dumbbell"></i>
+                    </div>
+                    <span class="mantra-word">Seja Forte</span>
+                    <span class="mantra-desc">Para aguentar o quilômetro final e os fardos da vida.</span>
+                </div>
+                <div class="mantra-card bondoso">
+                    <div class="mantra-icon-wrapper">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                    </div>
+                    <span class="mantra-word">Seja Bondoso</span>
+                    <span class="mantra-desc">Para entender que a força sem empatia é vazia.</span>
+                </div>
+                <div class="mantra-card corajoso">
+                    <div class="mantra-icon-wrapper">
+                        <i class="fa-solid fa-fire-flame-curved"></i>
+                    </div>
+                    <span class="mantra-word">Seja Corajoso</span>
+                    <span class="mantra-desc">Para aceitar novos desafios e nunca ter medo de recomeçar.</span>
+                </div>
+            </div>
+            
+            <div class="hero-buttons">
+                <a href="#dashboard" class="btn-primary">Acompanhar Evolução</a>
+                <a href="#jornada" class="btn-secondary">Minha História</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span class="mouse-icon">
+                <span class="scroll-wheel"></span>
+            </span>
+            <span class="scroll-text">Deslize para explorar</span>
+        </div>
+    </section>
+
+    <!-- Seção Minha Jornada (Biografia) -->
+    <section id="jornada" class="jornada-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-pre-title">Quem Sou</span>
+                <h2 class="section-title">Minha Jornada de Transformação</h2>
+                <div class="title-bar"></div>
+            </div>
+            
+            <div class="jornada-grid">
+                <!-- Coluna de Imagem / Portrait -->
+                <div class="jornada-image-container">
+                    <div class="image-wrapper">
+                        <img id="portrait-img" src="media/destaques/f61bb2cb-3db1-4e04-a4ae-0e6925a6eb93.jpg" alt="Barbara Zarate correndo" class="portrait-img">
+                        <div class="image-overlay-glow"></div>
+                        
+                        <!-- Mini Cards Flutuantes com Métricas -->
+                        <div class="floating-metric top-left">
+                            <i class="fa-solid fa-clock"></i>
+                            <div>
+                                <span class="metric-num">~3</span>
+                                <span class="metric-lbl">Anos de Corrida</span>
+                            </div>
+                        </div>
+                        <div class="floating-metric bottom-right">
+                            <i class="fa-solid fa-medal"></i>
+                            <div>
+                                <span class="metric-num">GTRun</span>
+                                <span class="metric-lbl">Equipe Oficial</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Coluna do Texto da Biografia -->
+                <div class="jornada-text-container">
+                    <h3>O Caminho se Faz Correndo</h3>
+                    <p class="bio-paragraph">Há quase três anos, dei o meu primeiro passo. Naquele momento, eu não sabia que a corrida seria muito mais do que um exercício físico; eu não imaginava que cada quilômetro percorrido estaria, na verdade, redesenhando quem eu sou por dentro.</p>
+                    <p class="bio-paragraph">Hoje, como parte da família <strong>GTRun</strong>, olho para trás e vejo que a evolução de um atleta não se mede apenas pelo relógio ou pelas medalhas no peito, mas pela maturidade gravada na alma.</p>
+                    
+                    <blockquote class="bio-quote">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p>A minha única comparação é com quem eu era antes. Eu corro para superar a Barbara de ontem.</p>
+                    </blockquote>
+                    
+                    <h4>A Arte de Olhar para Dentro</h4>
+                    <p class="bio-paragraph">No mundo da performance, é fácil cair na armadilha de olhar para o lado. Mas aprendi que o meu maior adversário — e meu maior aliado — vive no espelho. Entendi que cada pessoa carrega uma bagagem única e, ao honrar o meu processo e celebrar cada pequena conquista, eu respeito a minha própria história. Não corro para ser melhor que os outros; corro para superar a mim mesma.</p>
+                    
+                    <h4>O Extraordinário no Cotidiano</h4>
+                    <p class="bio-paragraph">Muitos buscam a corrida apenas pela glória da linha de chegada, mas eu encontrei a beleza no caminho. Para mim, <em>"correr é transformar dias comuns em conquistas extraordinárias"</em>. É no treino de terça-feira, no despertar cedo, no suor que escorre em dias nublados, que a mágica acontece. A corrida me ensinou que a vida é feita de momentos simples que, quando vividos com propósito, se tornam grandiosos.</p>
+
+                    <h4>Moldada pelo Desafio e pela Fé</h4>
+                    <p class="bio-paragraph">Minha trajetória não foi feita apenas de asfalto liso e vento a favor. Houve subidas íngremes, cansaço e incertezas. No entanto, é nessas subidas que minha fé se fortalece. Sou profundamente grata a Deus, não apenas pelas vitórias que celebramos no pódio, mas principalmente pelos desafios. Foram os dias difíceis que me fizeram crescer, que me ensinaram a confiar além da minha visão e que moldaram meu coração com uma maturidade que só o esforço honesto traz.</p>
+                    
+                    <div class="bio-footer">
+                        <span class="signature">Barbara Zarate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Painel de Evolução (Dashboard) -->
+    <section id="dashboard" class="dashboard-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-pre-title">Métricas de Performance</span>
+                <h2 class="section-title">Painel de Evolução Strava</h2>
+                <p class="section-desc">Dados integrados das minhas atividades reais do aplicativo Strava.</p>
+                <div class="title-bar"></div>
+            </div>
+
+            <!-- Grid de Estatísticas Gerais (Métricas Principais) -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon-wrapper purple">
+                        <i class="fa-solid fa-route"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-label">Distância Rastreada</span>
+                        <h3 class="stat-value" id="stat-total-distance">1.071,0 km</h3>
+                        <span class="stat-detail">Volume total acumulado</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon-wrapper orange">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-label">Tempo em Movimento</span>
+                        <h3 class="stat-value" id="stat-total-time">159,9h</h3>
+                        <span class="stat-detail">Horas ativas dedicadas</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon-wrapper crimson">
+                        <i class="fa-solid fa-mountain"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-label">Ganho Altura (D+)</span>
+                        <h3 class="stat-value" id="stat-total-elevation">4.579 m</h3>
+                        <span class="stat-detail">Subidas vencidas</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon-wrapper cyan">
+                        <i class="fa-solid fa-fire"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-label">Calorias Queimadas</span>
+                        <h3 class="stat-value" id="stat-total-calories">58.163k</h3>
+                        <span class="stat-detail">Energia gasta em treinos</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon-wrapper blue">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-label">Frequência Cardíaca Média</span>
+                        <h3 class="stat-value" id="stat-avg-hr">152 bpm</h3>
+                        <span class="stat-detail">Média ponderada na corrida</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon-wrapper green">
+                        <i class="fa-solid fa-person-running"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-label">Total de Treinos</span>
+                        <h3 class="stat-value" id="stat-total-count">185</h3>
+                        <span class="stat-detail"><span id="stat-run-count">96</span> Corridas | <span id="stat-cycle-count">20</span> Pedais</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gráficos e Analytics Layout -->
+            <div class="analytics-layout">
+                <!-- Abas dos Gráficos -->
+                <div class="charts-container-card">
+                    <div class="chart-header">
+                        <div class="chart-title-group">
+                            <i class="fa-solid fa-chart-simple"></i>
+                            <h4>Análise Visual de Evolução</h4>
+                        </div>
+                        <div class="chart-tabs">
+                            <button class="chart-tab active" data-chart="volume">Volume Mensal</button>
+                            <button class="chart-tab" data-chart="pace">Evolução de Pace</button>
+                            <button class="chart-tab" data-chart="hr">Zonas Cardíacas</button>
+                            <button class="chart-tab" data-chart="sports">Corrida vs Pedalada</button>
+                        </div>
+                    </div>
+                    
+                    <div class="chart-body">
+                        <!-- Wrapper para garantir proporção e responsividade do Canvas -->
+                        <div class="chart-wrapper">
+                            <canvas id="evolutionChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Painel Lateral de Recordes e Conquistas Pessoais -->
+                <div class="records-card">
+                    <div class="records-header">
+                        <i class="fa-solid fa-trophy"></i>
+                        <h4>Recordes Pessoais (RPs)</h4>
+                    </div>
+                    <div class="records-list">
+                        <div class="record-item">
+                            <div class="record-meta">
+                                <span class="record-title">Melhor Pace em 5 km</span>
+                                <span class="record-date">Maio, 2026</span>
+                            </div>
+                            <div class="record-value-badge purple">
+                                4:32 /km
+                            </div>
+                        </div>
+                        <div class="record-item">
+                            <div class="record-meta">
+                                <span class="record-title">Melhor Pace em 10 km</span>
+                                <span class="record-date">Abril, 2026 (Live Run)</span>
+                            </div>
+                            <div class="record-value-badge orange">
+                                4:45 /km
+                            </div>
+                        </div>
+                        <div class="record-item">
+                            <div class="record-meta">
+                                <span class="record-title">Maior Pedalada</span>
+                                <span class="record-date">Fevereiro, 2026</span>
+                            </div>
+                            <div class="record-value-badge green">
+                                50,00 km
+                            </div>
+                        </div>
+                        <div class="record-item">
+                            <div class="record-meta">
+                                <span class="record-title">Maior Ganho de Elevação</span>
+                                <span class="record-date">Junho, 2026</span>
+                            </div>
+                            <div class="record-value-badge blue">
+                                627 m
+                            </div>
+                        </div>
+                        <div class="record-item">
+                            <div class="record-meta">
+                                <span class="record-title">Maior Distância Corrida</span>
+                                <span class="record-date">Junho, 2026</span>
+                            </div>
+                            <div class="record-value-badge crimson">
+                                11,12 km
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Feed de Atividades (Strava Feed) -->
+    <section id="atividades" class="atividades-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-pre-title">Treino a Treino</span>
+                <h2 class="section-title">Feed de Atividades Recentes</h2>
+                <p class="section-desc">Estatísticas e fotos de cada atividade sincronizada direto do meu Strava.</p>
+                <div class="title-bar"></div>
+            </div>
+
+            <!-- Filtros e Busca -->
+            <div class="filter-bar">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="search-input" placeholder="Pesquisar treinos...">
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="corrida">
+                        <i class="fa-solid fa-person-running"></i> Corridas
+                    </button>
+                    <button class="filter-btn" data-filter="pedalada">
+                        <i class="fa-solid fa-bicycle"></i> Pedais
+                    </button>
+                    <button class="filter-btn" data-filter="midia">
+                        <i class="fa-solid fa-image"></i> Com Fotos
+                    </button>
+                </div>
+            </div>
+
+            <!-- Lista de Atividades (Feed Estilo Strava) -->
+            <div class="activities-feed" id="activities-feed">
+                <!-- As atividades serão injetadas dinamicamente via JavaScript -->
+                <div class="feed-loader">
+                    <i class="fa-solid fa-circle-notch fa-spin"></i> Carregando atividades...
+                </div>
+            </div>
+
+            <!-- Botão Ver Mais / Paginação -->
+            <div class="load-more-container">
+                <button id="load-more-btn" class="btn-secondary">Carregar Mais Atividades</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Galeria de Mídia (Destaques) -->
+    <section id="galeria" class="galeria-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-pre-title">Mídia</span>
+                <h2 class="section-title">Galeria de Destaques</h2>
+                <p class="section-desc">Registros das melhores corridas, pódios, superações e bastidores de treinos.</p>
+                <div class="title-bar"></div>
+            </div>
+
+            <!-- Abas da Galeria -->
+            <div class="galeria-tabs">
+                <button class="galeria-tab active" data-gallery-filter="all">Todas as Fotos</button>
+                <button class="galeria-tab" data-gallery-filter="destaque">Melhores Momentos</button>
+                <button class="galeria-tab" data-gallery-filter="treino">Corrida & Ciclismo</button>
+            </div>
+
+            <!-- Grid de Fotos Masonry -->
+            <div class="gallery-grid" id="gallery-grid">
+                <!-- Injetado dinamicamente via JS com fotos da pasta media e media/destaques -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal para Galeria e Imagens de Atividade -->
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Fechar visualização">&times;</button>
+        <button class="lightbox-prev" id="lightbox-prev" aria-label="Foto anterior">&#10094;</button>
+        <button class="lightbox-next" id="lightbox-next" aria-label="Próxima foto">&#10095;</button>
+        <div class="lightbox-content-wrapper">
+            <img src="" alt="" class="lightbox-image" id="lightbox-img">
+            <div class="lightbox-caption" id="lightbox-caption">Legenda da imagem</div>
+        </div>
+    </div>
+
+    <!-- Rodapé Premium -->
+    <footer class="footer-container">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="footer-logo-bold">BARBARA</span>
+                <span class="footer-logo-light">ZARATE</span>
+                <p class="footer-quote">"A minha única comparação é com quem eu era antes."</p>
+            </div>
+            
+            <div class="footer-mantra">
+                <div class="footer-mantra-item"><strong>Forte.</strong></div>
+                <div class="footer-mantra-item"><strong>Bondoso.</strong></div>
+                <div class="footer-mantra-item"><strong>Corajoso.</strong></div>
+            </div>
+
+            <div class="footer-links">
+                <a href="#inicio">Início</a>
+                <a href="#jornada">Minha Jornada</a>
+                <a href="#dashboard">Estatísticas</a>
+                <a href="#atividades">Atividades</a>
+                <a href="#galeria">Galeria</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Barbara Zarate. Todos os direitos reservados. Sincronizado com Strava.</p>
+            <div class="social-icons">
+                <a href="https://www.strava.com/athletes/barbara_zarate" target="_blank" aria-label="Strava"><i class="fa-brands fa-strava"></i></a>
+                <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Fé"><i class="fa-solid fa-cross"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- Script do Chart.js via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Script principal da aplicação -->
+    <script src="app.js"></script>
+</body>
+</html>
